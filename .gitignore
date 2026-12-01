@@ -1,0 +1,14 @@
+# Python environment and caches
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Quick (smoke-test) outputs from `python run_all.py --quick`;
+# only the full-run results and figures are kept in the repository
+figures/quick/
+results/*_N300_*
+results/*_N150_*
+!results/spread_vis_N300_*
+
+# superseded copy of network_table_N2000_k6_wsp0.1_seed20261118.csv (older file name)
+results/network_table_N2000_k6_seed20261118.csv
